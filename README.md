@@ -98,32 +98,6 @@ const ahmed = {
 
 </div>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AhmedNasir7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&ring_color=F72585&icon_color=F72585&title_color=F72585&bg_color=0D1117" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedNasir7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=F72585" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmedNasir7&theme=tokyonight&hide_border=true&fire=F72585&ring=F72585&currStreakLabel=F72585&background=0D1117" />
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=AhmedNasir7&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8&no-bg=true" />
-
-</div>
-
----
 
 ## 📈 Contribution Graph
 
@@ -139,8 +113,7 @@ const ahmed = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/your-handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/AhmedNasir7)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedNasir7)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashblazer17@gmail.com)
 
