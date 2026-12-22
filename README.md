@@ -22,7 +22,7 @@
 const ahmed = {
   role     : "Full-Stack Developer | Mobile Engineer | ML/AI Enthusiast",
   location : "Lahore, Pakistan 🇵🇰",
-  education: "FAST NUCES — BSCS (Year 3)",
+  education: "FAST NUCES — BSCS (Year 4)",
 
   languages: ["C++", "C", "Assembly", "Java", "Python", "JavaScript", "TypeScript"],
 
